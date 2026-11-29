@@ -1,1 +1,1 @@
-https://w1790830945-osr382958.slack.com/archives/C0C5XR19HTK/p1795064732086219
+https://kotadori.github.io/manabico_UI_demo/
